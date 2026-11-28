@@ -1,0 +1,1 @@
+select max(salary) as SecondHighestSalary from Employee <(select max(salary) from Employee)

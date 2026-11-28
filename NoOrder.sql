@@ -1,0 +1,1 @@
+select c.name as Customers from Customers c left join Order o on c.id=o.customerId where o.id is null;
